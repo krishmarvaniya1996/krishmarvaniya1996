@@ -1,72 +1,132 @@
-# Hi, I'm Krish Marvaniya
+![Animated introduction](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=28&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Krish+Marvaniya;Full-Stack+Developer+in+the+making;Building+clean%2C+secure+web+experiences)
 
 
 
-**B.Tech IT Student · Aspiring Full-Stack Developer · Web Security Learner**
+# Krish Marvaniya
 
 
 
-I enjoy building practical web applications, learning how systems work, and improving the security of the software I create. I am focused on strengthening my full-stack development fundamentals while exploring cybersecurity through ethical, permission-based labs.
+**B.Tech IT Student · Full-Stack Developer in the making · Web Security Learner**
 
 
 
-## What I’m working on
+[![Followers](https://img.shields.io/github/followers/krishmarvaniya1996?label=Followers&style=for-the-badge&color=0ea5e9&labelColor=0f172a)](https://github.com/krishmarvaniya1996?tab=followers) [![Profile views](https://komarev.com/ghpvc/?username=krishmarvaniya1996&style=for-the-badge&color=22c55e&label=PROFILE+VIEWS)](https://github.com/krishmarvaniya1996)
 
 
 
-Building responsive and accessible full-stack web applications.  
+## About me
 
-Learning REST APIs, authentication, databases, testing, and deployment.  
 
-Exploring secure coding, OWASP Top 10, Linux, networking, and defensive security.  
 
-Creating small projects consistently and documenting what I learn.
+I like turning ideas into practical web applications and understanding how to make them safer. My current path combines **full-stack development** with a growing interest in **ethical, permission-based cybersecurity**.
 
+
+
+## Building now
+
+
+
+- Responsive interfaces with HTML, CSS, JavaScript and React
+- 
+- REST APIs, authentication and database-backed applications
+- 
+- Clean Git workflows, documentation and deployment fundamentals
+- 
+
+
+## Exploring next
+
+
+
+- Secure coding and OWASP Top 10
+- 
+- Linux, networking and web security labs
+- 
+- Testing, performance and maintainable architecture
+- 
 
 
 ## Tech stack
 
 
 
-**Frontend:** HTML, CSS, JavaScript, React *(learning and building)*  
-
-**Backend:** Node.js, Express *(learning and building)*  
-
-**Database:** MongoDB, SQL *(learning and building)*  
-
-**Tools:** Git, GitHub, VS Code, Linux  
-
-**Security interests:** Secure authentication, input validation, OWASP Top 10, web security labs
+![Tech stack](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,git,github,linux,vscode&perline=6)
 
 
 
-## Featured learning projects
+## Featured projects
 
 
 
-**[Full-Stack Task Manager](https://github.com/krishmarvaniya1996/full-stack-task-manager)**  
-
-A CRUD application focused on clean UI, REST APIs, and authentication.
+### [Full-Stack Task Manager](https://github.com/krishmarvaniya1996/full-stack-task-manager)
 
 
 
-**[Secure Auth API](https://github.com/krishmarvaniya1996/secure-auth-api)**  
-
-A learning project for password hashing, validation, protected routes, and secure API practices.
+`CRUD` `REST API` `Authentication` `Responsive UI`
 
 
 
-**[Cybersecurity Lab Notes](https://github.com/krishmarvaniya1996/cybersecurity-lab-notes)**  
-
-Ethical, permission-based notes and practice write-ups for web security and Linux fundamentals.
+A learning project focused on task workflows, clean UI, REST APIs and authentication.
 
 
 
-## Current goal
+[![View project](https://img.shields.io/badge/VIEW_PROJECT-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishmarvaniya1996/full-stack-task-manager)
 
 
 
-To become a strong full-stack developer who writes maintainable, secure, and user-focused software. I’m open to learning opportunities, internships, and collaborations on beginner-friendly software projects.
+### [Secure Auth API](https://github.com/krishmarvaniya1996/secure-auth-api)
+
+
+
+`Validation` `Password hashing` `Protected routes` `Defensive design`
+
+
+
+A focused learning project for secure authentication patterns and defensive API development.
+
+
+
+[![View project](https://img.shields.io/badge/VIEW_PROJECT-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishmarvaniya1996/secure-auth-api)
+
+
+
+### [Cybersecurity Lab Notes](https://github.com/krishmarvaniya1996/cybersecurity-lab-notes)
+
+
+
+`OWASP Top 10` `Linux` `Networking` `Secure development`
+
+
+
+Ethical notes and practice write-ups for web security and defensive programming fundamentals.
+
+
+
+[![View notes](https://img.shields.io/badge/VIEW_NOTES-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishmarvaniya1996/cybersecurity-lab-notes)
+
+
+
+## My developer principles
+
+
+
+`Build with purpose` · `Document the journey` · `Secure by default` · `Improve every iteration`
+
+
+
+## Current focus
+
+
+
+```text
+
+Full-stack foundations  ███████████████░░░  Building
+
+Secure web development  ███████████░░░░░░  Exploring
+
+Open-source habits      ████████░░░░░░░░░  Growing
+
+```
 
 
 
@@ -74,12 +134,13 @@ To become a strong full-stack developer who writes maintainable, secure, and use
 
 
 
-GitHub: [@krishmarvaniya1996](https://github.com/krishmarvaniya1996)
+[![GitHub](https://img.shields.io/badge/GitHub-krishmarvaniya1996-181717?style=for-the-badge&logo=github)](https://github.com/krishmarvaniya1996)
 
 
 
----
+> This profile is a living record of my learning journey. Project claims stay honest and are updated as I build.
 
 
 
-*This profile documents my learning journey. Project descriptions are kept honest and will be updated as features are implemented.*
+
+
